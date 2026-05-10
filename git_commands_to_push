@@ -1,0 +1,18 @@
+git init
+git add .
+
+git config --global user.email "email dyalk"
+git config --global user.name "github username dyalk"
+
+git commit -m "your message"
+
+git remote add origin https://github.com/<USER-NAME>/<REPO-NAME>.git
+
+git branch -M main
+git push -u origin main
+
+username: <GITHUB-USER-NAME>
+password: <TOKEN>
+
+Go here to get your <TOKEN> : https://github.com/settings/tokens
+git remote set-url origin https://<TOKEN>@github.com/<USER-NAME>/<REPO-NAME>

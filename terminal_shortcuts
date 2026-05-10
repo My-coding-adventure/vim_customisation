@@ -1,0 +1,13 @@
+https://superuser.com/questions/362113/how-to-delete-all-characters-after-cursor-in-shell
+
+Delete the line:       Ctrl + u
+Delete to End:         Ctrl + k
+Delete previous word:  Ctrl + w  or  Alt + Backspace
+Undo last deletion:    Ctrl + _
+Move to start of line  Ctrl + A
+Move to end of line    Ctrl + E
+
+vim ~/.zshrc
+
+" undo with Control + z:
+bindkey '^Z' undo
